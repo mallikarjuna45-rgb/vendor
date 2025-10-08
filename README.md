@@ -132,7 +132,6 @@ See [Swagger API docs](https://vendor-1-wfvd.onrender.com/docs) for details.
 - **Frontend:**
   - react
   - vite
-  - socket.io-client
   - axios
 
 ---
@@ -169,3 +168,4 @@ See [Swagger API docs](https://vendor-1-wfvd.onrender.com/docs) for details.
 
 
 **Enjoy managing your mini vendor catalog!**
+
