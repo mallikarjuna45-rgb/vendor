@@ -56,7 +56,7 @@ A simple, real-time product catalog management app supporting CRUD operations, p
 
 1. **Clone the repo:**
     ```bash
-    git clone <frontend-repo-url>
+    git clone <https://github.com/mallikarjuna45-rgb/vendor>
     cd <frontend-folder>
     ```
 
@@ -83,7 +83,7 @@ A simple, real-time product catalog management app supporting CRUD operations, p
 
 1. **Clone the repo:**
     ```bash
-    git clone <backend-repo-url>
+    git clone (https://github.com/mallikarjuna45-rgb/vendor)
     cd <backend-folder>
     ```
 
@@ -133,9 +133,35 @@ See [Swagger API docs](https://vendor-1-wfvd.onrender.com/docs) for details.
   - react
   - vite
   - axios
+  - toast
 
 ---
+##Run Locally
 
+Clone the repository:
+
+```bash
+git clone https://github.com/mallikarjuna45-rgb/vendor.git
+cd vendor
+```
+
+### Start the Backend (FastAPI with Uvicorn)
+
+```bash
+cd Vendor-backend
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+### Start the Frontend (React)
+
+Open a new terminal, then:
+
+```bash
+cd vendor-frontend
+npm install
+npm run dev
+```
 ## 🖼️ Image Upload (Cloudinary)
 
 - Images uploaded via frontend are stored in Cloudinary.
@@ -146,7 +172,6 @@ See [Swagger API docs](https://vendor-1-wfvd.onrender.com/docs) for details.
 ## 📝 Notes
 
 - Pagination is implemented for efficient product listing.
-- Real-time updates via Socket.IO keep all clients in sync.
 - CI/CD ensures automatic deployment on Vercel and Render.
 
 ---
@@ -168,4 +193,5 @@ See [Swagger API docs](https://vendor-1-wfvd.onrender.com/docs) for details.
 
 
 **Enjoy managing your mini vendor catalog!**
+
 
