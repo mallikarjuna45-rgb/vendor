@@ -1,0 +1,16 @@
+/* Import Bootstrap CSS first */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Optional: Google Fonts for a nicer look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  /* Apply your desired global font and colors directly */
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fa; /* Light gray, common Bootstrap background */
+  color: #212529; /* Dark text, common Bootstrap text color */
+}

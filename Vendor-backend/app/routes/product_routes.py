@@ -11,7 +11,7 @@ async def create_product(
     name: str = Form(...),
     description: str = Form(...),
     price: float = Form(...),
-    file: UploadFile = File(None)
+    file: UploadFile = File()
 ):
     if price <= 0:
         raise HTTPException(status_code=400, detail="Price must be greater than 0")
